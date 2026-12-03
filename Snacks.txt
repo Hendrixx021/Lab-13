@@ -1,0 +1,6 @@
+Lina,chips,2
+Omar,juice,1
+Hiba,chips,ok
+Tarek,juice,3
+Zeina,water,1
+Sami,chips,4
